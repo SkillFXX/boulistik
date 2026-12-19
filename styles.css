@@ -18,6 +18,9 @@
 
 body {
     background-color: var(--background);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
 }
 
 
@@ -26,20 +29,20 @@ body {
     display: flex;
     align-items: center;
     background-color: var(--primary);
-    height: 110px;
     clear: both;
-
+    flex-wrap: wrap;
 }
 
 .header-bleu {
-    display: flex;
     padding: 10px 20px;
+    justify-content: center;
 }
 
 .footer-bleu {
     gap: 70px;
-    padding-inline: 5%;
     color: var(--blanc);
+    padding: 30px 5%;
+    margin-top: auto;
 }
 
 
@@ -88,12 +91,10 @@ body {
 
 
 .cotegauche{
-
     width: 400px;
     height: auto;
     float: left;
     margin-right: 15px;
-
 }
 
 .cotedroit {
@@ -125,7 +126,6 @@ h3 {
 
 #tktfrr {
     text-align: center;
-    margin: 0 auto;
     background-color: var(--primary);
     height: 120px;
 }
@@ -136,25 +136,27 @@ h3 {
 }
 
 
-nav {
+.nav {
     display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
 }
 
-nav ul li {
+.nav li {
     list-style: none;
     display: inline-block;
 }
 
-nav ul li a .nav-txt{
+.nav li a .nav-txt{
     font-family: 'Montserrat', sans-serif;
-    margin-right: 15px;
     padding: 10px;
     border: 2px solid var(--highlight);
     border-radius: 10px;
     transition: all 0.3s;
 }
 
-nav ul li:hover a .nav-txt{
+.nav li:hover a .nav-txt{
     transform: rotate(360deg) scale(1.1);
     box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
 }
@@ -165,6 +167,7 @@ nav ul li:hover a .nav-txt{
     flex-wrap: wrap;
     gap: 20px;
     padding: 20px;
+    justify-content: center;
 }
 
 .produits-container a {
@@ -176,27 +179,19 @@ nav ul li:hover a .nav-txt{
     text-decoration: underline solid var(--accent) !important;
 }
 
-.produit {
-    padding: 40px 20px;
-    margin: 0 auto;
+.produits-container .produit {
+    flex: 1 1 180px;
+    max-width: 250px;
+    min-width: 180px;
+    padding: 12px;
     border: 1px solid #ccc;
     border-radius: 4px;
     text-align: center;
     box-sizing: border-box;
 }
 
-.produits-container .produit {
-    flex: 1 1 calc(20% - 20px);
-    max-width: calc(20% - 20px);
-}
-
-.produit img {
-    width: 300px;
-}
-
 .produits-container .produit img {
-    max-width: 100%;
-    height: auto;
+    width: 100%;
     border-radius: 4px;
     margin-bottom: 10px;
 }
@@ -211,10 +206,9 @@ nav ul li:hover a .nav-txt{
 
 .conteneur {
     max-width: 1200px;
-    min-width: 100vh;
     margin: 0 auto;
     padding: 20px;
-    min-height: calc(100vh - 400px);
+    height: auto;
 }
 
 

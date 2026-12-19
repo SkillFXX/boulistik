@@ -28,22 +28,20 @@
             <button type="submit" class="search-btn">🔍</button>
         </form>
 
-        <nav>
-            <ul>
-                <li><a href="produits.php">
-                        <div class="nav-txt">Produits</div>
-                    </a></li>
-                <li><a href="contact-faq.php">
-                        <div class="nav-txt">Questions récurentes</div>
-                    </a></li>
-                <li><a href="Tutoriel.php">
-                        <div class="nav-txt">Tutoriel</div>
-                    </a></li>
-                <li><a href="Conseille.php">
-                        <div class="nav-txt">Conseilles</div>
-                    </a></li>
+        <ul class="nav">
+            <li><a href="produits.php">
+                    <div class="nav-txt">Produits</div>
+                </a></li>
+            <li><a href="contact-faq.php">
+                    <div class="nav-txt">Questions récurentes</div>
+                </a></li>
+            <li><a href="Tutoriel.php">
+                    <div class="nav-txt">Tutoriel</div>
+                </a></li>
+            <li><a href="Conseille.php">
+                    <div class="nav-txt">Conseilles</div>
+                </a></li>
 
-            </ul>
-        </nav>
+        </ul>
     </header>
     <main class="conteneur">
