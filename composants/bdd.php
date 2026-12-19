@@ -1,8 +1,10 @@
 <?php
-$servername = 'localhost';
-$username = 'root';
-$password = 'rootroot';
-$dbname = "boulistik";
+// Identifiants lus depuis les variables d'environnement (définies dans Dokploy).
+// Valeurs par défaut pour le développement en local.
+$servername = getenv('DB_HOST') ?: 'localhost';
+$username = getenv('DB_USER') ?: 'root';
+$password = getenv('DB_PASSWORD') ?: 'rootroot';
+$dbname = getenv('DB_NAME') ?: 'boulistik';
 
 $conn = new mysqli($servername, $username, $password);
 
