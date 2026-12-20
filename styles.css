@@ -203,6 +203,10 @@ h3 {
     color: var(--accent);
 }
 
+.produit img {
+    max-width: 300px;
+    width: 100%;
+}
 
 .conteneur {
     max-width: 1200px;
@@ -294,4 +298,9 @@ details p {
     height: 100px;
     margin: 0 10px;
     border-radius: 4px;
+}
+
+video {
+    max-width: 500px;
+    width: 100%;
 }
